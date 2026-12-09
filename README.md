@@ -72,6 +72,7 @@
 
 ## 🆕 Newly Added Apps!
 
+- `FDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 - `FDM` [Wintodo](https://apps.microsoft.com/detail/9PF4DX2BSF0X)
 - `FDM` [Fluver](https://github.com/Tech5G5G/Fluentver) <sup>`FOSS`</sup>
 - `FDM` [FluentPDF](https://apps.microsoft.com/detail/9mwvmjs26mkg)
@@ -209,6 +210,7 @@
   - `FDM` [ImageGlass](https://github.com/d2phap/ImageGlass) <sup>`FOSS`</sup>
   - `FDM` [Sakura Photo Viewer](https://apps.microsoft.com/store/detail/sakura-photo-viewer/9PG9N9FTR590?hl=en-us&gl=us)
   - `FDM` [Visum Photo Viewer](https://apps.microsoft.com/store/detail/visum-photo-viewer/9N1X3Z50BLM8)
+  - `FDM` [Constellate](https://apps.microsoft.com/detail/9P2ZF3HVBGZX)
 
 - ### ⛩️ Anime/Manga
   - `FDM` [Totoro](https://github.com/insomniachi/Totoro) <sup>`FOSS`</sup>
